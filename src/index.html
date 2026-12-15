@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'">
+<title>さくらちゃん</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="stage">
+    <img id="bg" alt="">
+    <img id="chara" alt="">
+
+    <div id="box">
+        <div id="name"></div>
+        <div id="text"></div>
+        <div id="next">▼</div>
+    </div>
+
+    <div id="choices"></div>
+
+    <div id="free" class="hidden">
+        <input id="free_input" type="text" maxlength="80" placeholder="さくらちゃんに話しかける">
+        <button id="free_send">話す</button>
+        <button id="free_skip">（だまっている）</button>
+        <div id="free_note"></div>
+    </div>
+
+    <button id="menu_btn" class="hidden">メニュー</button>
+    <div id="menu" class="panel hidden">
+        <button id="menu_back">つづける</button>
+        <button id="menu_settings">設定</button>
+        <button id="menu_title">タイトルへ</button>
+    </div>
+</div>
+
+<div id="title" class="screen">
+    <h1>さくらちゃん</h1>
+    <p class="sub">試作版</p>
+    <div class="menu_list">
+        <button id="btn_new">はじめから</button>
+        <button id="btn_continue">つづきから</button>
+        <button id="btn_settings">設定</button>
+        <button id="btn_endings">見たおわり</button>
+        <button id="btn_quit">やめる</button>
+    </div>
+</div>
+
+<div id="endings" class="screen hidden">
+    <h2>見たおわり</h2>
+    <ul id="ending_list"></ul>
+    <button id="endings_back">もどる</button>
+</div>
+
+<div id="ending" class="screen hidden">
+    <p class="small">おわり</p>
+    <h2 id="ending_title"></h2>
+    <p class="small">（試作版はここまでです）</p>
+    <button id="ending_back">タイトルへ</button>
+</div>
+
+<div id="settings" class="screen hidden">
+    <h2>設定</h2>
+
+    <fieldset>
+        <legend>アドリブのAI</legend>
+        <label><input type="radio" name="ai" value="none"> 使わない（決まったセリフだけ）</label>
+        <label><input type="radio" name="ai" value="lmstudio"> LM Studio（このパソコンの中で動かす）</label>
+        <label><input type="radio" name="ai" value="gemini"> Gemini（インターネット）</label>
+    </fieldset>
+
+    <fieldset id="set_lm">
+        <legend>LM Studio</legend>
+        <label>アドレス <input id="lm_url" type="text"></label>
+        <label>モデル名 <input id="lm_model" type="text" placeholder="空なら読み込み中のモデル"></label>
+    </fieldset>
+
+    <fieldset id="set_gemini">
+        <legend>Gemini</legend>
+        <label>モデル名 <input id="gm_model" type="text"></label>
+        <label>APIキー <input id="gm_key" type="password" placeholder="入れるときだけ"></label>
+        <p id="gm_key_state" class="small"></p>
+        <button id="gm_forget">キーを消す</button>
+    </fieldset>
+
+    <div class="row">
+        <button id="set_save">保存</button>
+        <button id="set_test">ためしに話しかける</button>
+        <button id="set_back">もどる</button>
+    </div>
+    <p id="set_msg" class="small"></p>
+</div>
+
+<script src="sakura.js"></script>
+<script src="scenario.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

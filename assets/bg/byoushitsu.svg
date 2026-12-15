@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" preserveAspectRatio="xMidYMid slice">
+<!-- 仮の背景 病室 -->
+<rect width="1600" height="900" fill="#1b2238"/>
+<rect y="640" width="1600" height="260" fill="#232b44"/>
+<rect x="160" y="110" width="440" height="360" fill="#0b0f1c" stroke="#3a4466" stroke-width="10"/>
+<line x1="380" y1="110" x2="380" y2="470" stroke="#3a4466" stroke-width="8"/>
+<circle cx="270" cy="200" r="34" fill="#e8e6ef" opacity="0.85"/>
+<rect x="900" y="420" width="600" height="60" fill="#d8dde8"/>
+<rect x="900" y="480" width="600" height="200" fill="#c4cbd9"/>
+<rect x="760" y="430" width="100" height="250" fill="#2f3854"/>
+<rect x="790" y="370" width="44" height="58" fill="#e8e6ef" stroke="#3a4466" stroke-width="4"/>
+<text x="40" y="60" font-size="26" text-anchor="start" fill="#9aa0b8" font-family="Yu Gothic UI, Meiryo, sans-serif">仮の背景：夜の病室</text>
+</svg>

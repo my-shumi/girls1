@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="600" height="900">
+<!-- 仮の絵 さくら びっくり -->
+<path d="M150 880 L150 230 Q150 120 300 110 Q450 120 450 230 L450 880 Z" fill="#4a3038"/>
+<path d="M120 900 Q130 640 300 610 Q470 640 480 900 Z" fill="#b9d3e6"/>
+<path d="M120 900 Q128 650 240 620 L262 900 Z" fill="#e88aa8"/>
+<path d="M480 900 Q472 650 360 620 L338 900 Z" fill="#e88aa8"/>
+<rect x="272" y="480" width="56" height="140" fill="#f6dccd"/>
+<ellipse cx="300" cy="360" rx="112" ry="140" fill="#f6dccd"/>
+<path d="M188 330 Q190 200 300 196 Q410 200 412 330 Q380 250 330 244 Q300 290 240 262 Q206 290 188 330 Z" fill="#4a3038"/>
+<path d="M232 300 Q257 288 282 296" stroke="#3b2a2e" stroke-width="5" fill="none"/><path d="M318 296 Q343 288 368 300" stroke="#3b2a2e" stroke-width="5" fill="none"/>
+<ellipse cx="255" cy="350" rx="20" ry="26" fill="#fff" stroke="#3b2a2e" stroke-width="3"/><ellipse cx="255" cy="350" rx="13" ry="20" fill="#5a3d5c"/><circle cx="250" cy="343" r="4" fill="#fff"/>
+<ellipse cx="345" cy="350" rx="20" ry="26" fill="#fff" stroke="#3b2a2e" stroke-width="3"/><ellipse cx="345" cy="350" rx="13" ry="20" fill="#5a3d5c"/><circle cx="340" cy="343" r="4" fill="#fff"/>
+<path d="M300 372 L296 392" stroke="#d9b3a3" stroke-width="3"/>
+<ellipse cx="300" cy="420" rx="9" ry="12" fill="#a8505f"/>
+
+<rect x="0" y="0" width="600" height="48" fill="#141a2e" opacity="0.7"/>
+<text x="300" y="34" font-size="26" text-anchor="middle" fill="#e8e6ef" font-family="Yu Gothic UI, Meiryo, sans-serif">仮の絵：びっくり</text>
+</svg>

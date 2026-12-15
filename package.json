@@ -1,0 +1,17 @@
+{
+  "name": "girls1",
+  "version": "0.1.0",
+  "description": "さくらちゃんと話すアプリ（試作版）",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "usb": "node scripts/usb.js",
+    "check": "node scripts/check_flow.js",
+    "kari": "node scripts/make_kari.js"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.7.0"
+  }
+}

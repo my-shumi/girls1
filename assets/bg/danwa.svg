@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" preserveAspectRatio="xMidYMid slice">
+<!-- 仮の背景 談話室 -->
+<rect width="1600" height="900" fill="#1b2238"/>
+<rect y="640" width="1600" height="260" fill="#232b44"/>
+<rect x="980" y="110" width="440" height="360" fill="#0b0f1c" stroke="#3a4466" stroke-width="10"/>
+<line x1="1200" y1="110" x2="1200" y2="470" stroke="#3a4466" stroke-width="8"/>
+<circle cx="1300" cy="200" r="34" fill="#e8e6ef" opacity="0.85"/>
+<rect x="160" y="560" width="520" height="24" fill="#2f3854"/>
+<rect x="200" y="584" width="20" height="140" fill="#2f3854"/>
+<rect x="620" y="584" width="20" height="140" fill="#2f3854"/>
+<rect x="1460" y="520" width="60" height="120" fill="#2f3854"/>
+<ellipse cx="1490" cy="500" rx="60" ry="50" fill="#4f7a58"/>
+<text x="40" y="60" font-size="26" text-anchor="start" fill="#9aa0b8" font-family="Yu Gothic UI, Meiryo, sans-serif">仮の背景：夜の談話室</text>
+</svg>
