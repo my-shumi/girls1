@@ -1,0 +1,48 @@
+# main が更新されるたびに Windows 用の zip を作ってリリースに置く
+name: USB用のzipを作る
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: npm ci
+        run: npm ci
+        env:
+          ELECTRON_SKIP_BINARY_DOWNLOAD: "1"
+
+      - name: 組み立て
+        run: |
+          New-Item -ItemType Directory -Force out | Out-Null
+          node scripts/usb.js out
+
+      - name: zip にする
+        run: Compress-Archive -Path out/girls1 -DestinationPath girls1.zip -Force
+
+      - name: リリースに置く
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release delete latest --cleanup-tag --yes 2>$null
+          $global:LASTEXITCODE = 0
+          git push origin :refs/tags/latest 2>$null
+          $global:LASTEXITCODE = 0
+          $notes = "girls1.zip をダウンロードして、USBメモリの中に展開してください。`n展開してできた girls1 フォルダの「さくらちゃんに会う.bat」をダブルクリックすると起動します。`n`n（$((Get-Date).ToUniversalTime().AddHours(9).ToString('yyyy-MM-dd HH:mm')) 日本時間に作成）"
+          gh release create latest girls1.zip --target $env:GITHUB_SHA --title "さくらちゃん（いちばん新しい版）" --notes $notes --latest

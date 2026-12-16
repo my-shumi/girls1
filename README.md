@@ -11,22 +11,24 @@ Duetのクレジットが余っているので女の子を愛でるアプリで�
 
 ## USBメモリに入れる
 
-Windows のパソコンで、このリポジトリをクローンしたフォルダを開いて、次を順番に実行します。
-`E` のところは USB メモリのドライブ文字にします。
+1. リリースのページを開きます：https://github.com/my-shumi/girls1/releases/latest
+2. 「girls1.zip」をクリックしてダウンロードします
+3. ダウンロードした girls1.zip をダブルクリックで開きます
+4. 中の「girls1」フォルダを、USBメモリにドラッグしてコピーします
+5. USBメモリの girls1 フォルダの「さくらちゃんに会う.bat」をダブルクリックすると起動します
+
+zip は、このリポジトリが更新されるたびに自動で作り直されます。新しい版にするときは、USBメモリの girls1 フォルダの中の `app` フォルダを消してから、新しい zip の `app` フォルダをコピーします。`data` フォルダ（設定とセーブ）はそのまま残せます。
+
+USBメモリの中はこうなります。
 
 ```
-npm install
-npm run usb -- E
-```
-
-USB メモリの中にこうできます。
-
-```
-E:\girls1\
+girls1\
     さくらちゃんに会う.bat   ← ダブルクリックで起動
-    app\                     ← 本体（入れ直すたびに作り直し）
-    data\                    ← 設定とセーブ（入れ直しても消えない）
+    app\                     ← 本体
+    data\                    ← 設定とセーブ
 ```
+
+初めて起動するとき、Windows に「PC が保護されました」と出ることがあります。そのときは「詳細情報」を押してから「実行」を押します。
 
 ## 遊び方
 
@@ -66,6 +68,8 @@ Gemini のキーは USB メモリの `data\settings.json` にそのまま保存�
 
 ## 作る人むけ
 
+- 自分のパソコンで組み立てて USB に入れる：`npm install` のあと `npm run usb -- E`（`E` は USB のドライブ文字。PowerShell では `npm.cmd install`、`npm.cmd run usb -- E`）
+- main に push すると、Windows で組み立てた zip がリリースに置かれます（`.github/workflows/release.yml`）
 - `npm start`：その場で起動
 - `npm run check`：会話の流れがつながっているか確かめる
 - `npm run kari`：仮の絵を作り直す
