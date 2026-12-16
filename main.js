@@ -2,11 +2,16 @@ const { app, BrowserWindow, ipcMain, Menu } = require("electron");
 const path = require("path");
 const fs = require("fs");
 
-//USBのときは girls1/data に置く
+//インストールしたフォルダの data に置く
 function get_data_dir()
 {
     if(app.isPackaged){
-        return path.join(path.dirname(process.execPath), "..", "data");
+        let exe_dir = path.dirname(process.execPath);
+        //npm run usb で入れたとき girls1/app と girls1/data
+        if(fs.existsSync(path.join(exe_dir, "..", "さくらちゃんに会う.bat"))){
+            return path.join(exe_dir, "..", "data");
+        }
+        return path.join(exe_dir, "data");
     }
     return path.join(__dirname, "data");
 }

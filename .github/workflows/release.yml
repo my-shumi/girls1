@@ -1,5 +1,5 @@
-# main が更新されるたびに Windows 用の zip を作ってリリースに置く
-name: USB用のzipを作る
+# main が更新されるたびに Windows 用のセットアップ exe を作ってリリースに置く
+name: セットアップexeを作る
 
 on:
   push:
@@ -28,13 +28,10 @@ jobs:
         env:
           ELECTRON_SKIP_BINARY_DOWNLOAD: "1"
 
-      - name: 組み立て
-        run: |
-          New-Item -ItemType Directory -Force out | Out-Null
-          node scripts/usb.js out
-
-      - name: zip にする
-        run: Compress-Archive -Path out/girls1 -DestinationPath girls1.zip -Force
+      - name: セットアップ exe を作る
+        run: npm run setup
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: "false"
 
       - name: リリースに置く
         env:
@@ -44,5 +41,5 @@ jobs:
           $global:LASTEXITCODE = 0
           git push origin :refs/tags/latest 2>$null
           $global:LASTEXITCODE = 0
-          $notes = "girls1.zip をダウンロードして、USBメモリの中に展開してください。`n展開してできた girls1 フォルダの「さくらちゃんに会う.bat」をダブルクリックすると起動します。`n`n（$((Get-Date).ToUniversalTime().AddHours(9).ToString('yyyy-MM-dd HH:mm')) 日本時間に作成）"
-          gh release create latest girls1.zip --target $env:GITHUB_SHA --title "さくらちゃん（いちばん新しい版）" --notes $notes --latest
+          $notes = "girls1-setup.exe を好きな場所に保存して実行すると、インストール先を選べます。`n`n（$((Get-Date).ToUniversalTime().AddHours(9).ToString('yyyy-MM-dd HH:mm')) 日本時間に作成）"
+          gh release create latest dist/girls1-setup.exe --target $env:GITHUB_SHA --title "さくらちゃん（いちばん新しい版）" --notes $notes --latest
