@@ -8,7 +8,7 @@ function get_data_dir()
     if(app.isPackaged){
         let exe_dir = path.dirname(process.execPath);
         //npm run usb で入れたとき girls1/app と girls1/data
-        if(fs.existsSync(path.join(exe_dir, "..", "さくらちゃんに会う.bat"))){
+        if(fs.existsSync(path.join(exe_dir, "..", "girls1を起動.bat"))){
             return path.join(exe_dir, "..", "data");
         }
         return path.join(exe_dir, "data");
@@ -211,7 +211,7 @@ function make_window()
         height: 760,
         minWidth: 960,
         minHeight: 600,
-        title: "さくらちゃん",
+        title: "girls1",
         backgroundColor: "#141a2e",
         webPreferences: {
             preload: path.join(__dirname, "preload.js"),

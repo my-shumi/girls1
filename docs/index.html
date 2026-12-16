@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>girls1（開発中）</title>
+<meta name="description" content="女の子と会話するゲーム。開発中の試作版です。Windows版を配っています。">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<header class="top">
+    <div class="wrap">
+        <p class="badge">開発中</p>
+        <h1>girls1</h1>
+        <p class="lead">夜中に、女の子と話すゲーム。</p>
+        <p class="note">タイトルもまだ仮です。中身はこれからどんどん変わります。</p>
+        <p class="go"><a href="#download">ダウンロードの案内へ</a></p>
+    </div>
+</header>
+
+<main>
+
+<section class="wrap shot">
+    <img src="img/screen_talk.png" alt="ゲームの画面。夜の談話室で、さくらが話している">
+    <p class="cap">いまの画面。絵は仮のものです。</p>
+</section>
+
+<section class="wrap">
+    <h2>どんなゲーム？</h2>
+    <p>女の子と会話するゲームです。いずれ、性格や見た目をいろいろな中から選べるようにする予定です。</p>
+    <p>いまの試作版で会えるのは、1人目の女の子「さくら」だけです。</p>
+    <div class="chara">
+        <img src="img/sakura.svg" alt="さくら（仮の絵）">
+        <div>
+            <h3>さくら</h3>
+            <p>19歳。生まれつきの持病で、入退院を繰り返している。夜はたいてい病院の談話室で、ピンク色のパソコンをいじっている。</p>
+            <p>検査入院で眠れなかった夜、あなたは彼女に出会う。</p>
+        </div>
+    </div>
+</section>
+
+<section class="wrap">
+    <h2>遊び方</h2>
+    <ul class="list">
+        <li><b>話す：</b>クリック、Enter、スペースで次のセリフへ進みます</li>
+        <li><b>選ぶ：</b>ときどき出る選択肢で、会話が変わります</li>
+        <li><b>話しかける：</b>好きな言葉を入れて話しかけられる場面があります</li>
+        <li><b>おわり：</b>さくらの話は、おわり方が4つあります</li>
+    </ul>
+    <img class="small_shot" src="img/screen_choice.png" alt="選択肢の画面">
+</section>
+
+<section class="wrap">
+    <h2>AIのアドリブ</h2>
+    <p>話しかける場面では、AIがさくらとして返事をします。タイトル画面の「設定」で選べます。</p>
+    <ul class="list">
+        <li><b>使わない：</b>AIなしでも遊べます。話しかけた言葉に合わせて、決まった返事をします</li>
+        <li><b>LM Studio：</b>自分のパソコンの中で動かすAIを使います</li>
+        <li><b>Gemini：</b>インターネットのAIを使います。APIキーが必要です</li>
+    </ul>
+</section>
+
+<section class="wrap dl" id="download">
+    <h2>Windows版をダウンロード</h2>
+    <p>Windows 10 / 11 用です。インストール先は好きなフォルダ（USBメモリの中など）を選べます。</p>
+
+    <p class="btn_area">
+        <a class="btn" href="https://github.com/my-shumi/girls1/releases/latest/download/girls1-setup.exe">Windows版をダウンロード</a>
+    </p>
+    <p class="small">ファイル：girls1-setup.exe（約120MB）　ボタンを押すとダウンロードが始まります。</p>
+    <p class="small">保存先を選びたいときは、ボタンを右クリックして「名前を付けてリンク先を保存」を選びます。</p>
+
+    <h3>インストールのしかた</h3>
+    <ol class="steps">
+        <li>ダウンロードした girls1-setup.exe をダブルクリックします</li>
+        <li>青い画面で「Windows によって PC が保護されました」と出たら、「詳細情報」を押してから「実行」を押します</li>
+        <li>インストール先の画面で「参照」を押して、入れたいフォルダを選びます</li>
+        <li>「インストール」を押します。終わったら、インストール先の girls1.exe をダブルクリックすると起動します</li>
+    </ol>
+
+    <h3>2の画面が出るわけ</h3>
+    <p>このゲームは個人で作っていて、お金のかかる「署名」をしていません。そのため Windows が、知らない作者のアプリだと注意を出します。</p>
+
+    <h3>パソコンに残るもの</h3>
+    <ul class="list">
+        <li>設定、セーブ、キャッシュは、全部インストール先の data フォルダに入ります</li>
+        <li>デスクトップやスタートメニューのショートカットは作りません</li>
+        <li>Windows の「アプリと機能」に名前が載ります。消すときはそこからアンインストールします</li>
+    </ul>
+</section>
+
+<section class="wrap">
+    <h2>開発中なので</h2>
+    <ul class="list">
+        <li>絵はまだ仮です。あとで差しかえます</li>
+        <li>タイトル、話、遊び方は、これから変わります</li>
+        <li>新しい版は、上のボタンからいつでもダウンロードできます</li>
+    </ul>
+</section>
+
+</main>
+
+<footer>
+    <div class="wrap">
+        <p><a href="https://github.com/my-shumi/girls1">ソースコード（GitHub）</a>　<a href="https://github.com/my-shumi/girls1/releases/latest">更新の記録</a></p>
+    </div>
+</footer>
+
+</body>
+</html>

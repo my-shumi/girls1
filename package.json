@@ -1,7 +1,7 @@
 {
   "name": "girls1",
   "version": "0.1.0",
-  "description": "さくらちゃんと話すアプリ（試作版）",
+  "description": "女の子と会話するゲーム（開発中）",
   "main": "main.js",
   "private": true,
   "scripts": {
@@ -18,7 +18,7 @@
   },
   "build": {
     "appId": "io.github.my-shumi.girls1",
-    "productName": "さくらちゃん",
+    "productName": "girls1",
     "directories": {
       "output": "dist"
     },

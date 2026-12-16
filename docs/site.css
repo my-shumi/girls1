@@ -1,0 +1,162 @@
+/* ゲームと同じ色 夜→紺 パソコン→ピンク 植物→緑 */
+:root{
+    --night: #141a2e;
+    --deep: #0b0f1c;
+    --line: #3a4466;
+    --text: #e8e6ef;
+    --sub: #9aa0b8;
+    --pink: #e88aa8;
+    --green: #6fae7a;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    margin: 0;
+    background: var(--night);
+    color: var(--text);
+    font-family: "BIZ UDPGothic", "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+a{
+    color: var(--pink);
+}
+
+.wrap{
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.top{
+    padding: 72px 0 48px;
+    border-bottom: 1px solid var(--line);
+    text-align: center;
+}
+.badge{
+    display: inline-block;
+    margin: 0;
+    padding: 2px 12px;
+    border: 1px solid var(--green);
+    color: var(--green);
+    font-size: 14px;
+}
+.top h1{
+    margin: 12px 0 4px;
+    font-size: 64px;
+    letter-spacing: 0.15em;
+    color: var(--pink);
+    line-height: 1.2;
+}
+.lead{
+    margin: 0;
+    font-size: 22px;
+}
+.note{
+    margin: 8px 0 0;
+    color: var(--sub);
+    font-size: 15px;
+}
+.go{
+    margin: 24px 0 0;
+}
+
+section{
+    padding: 40px 20px;
+}
+section + section{
+    border-top: 1px solid var(--line);
+}
+
+h2{
+    margin: 0 0 16px;
+    font-size: 26px;
+    padding-left: 12px;
+    border-left: 4px solid var(--pink);
+}
+h3{
+    margin: 28px 0 8px;
+    font-size: 19px;
+}
+
+.shot img, .small_shot{
+    width: 100%;
+    display: block;
+    border: 1px solid var(--line);
+}
+.small_shot{
+    margin-top: 20px;
+}
+.cap, .small{
+    color: var(--sub);
+    font-size: 14px;
+}
+
+.chara{
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    margin-top: 20px;
+    padding: 20px;
+    background: var(--deep);
+    border-left: 4px solid var(--pink);
+}
+.chara img{
+    width: 160px;
+    flex-shrink: 0;
+}
+.chara h3{
+    margin-top: 0;
+    color: var(--pink);
+}
+
+.list, .steps{
+    padding-left: 1.4em;
+}
+.list li, .steps li{
+    margin: 6px 0;
+}
+
+.dl{
+    background: var(--deep);
+}
+.btn_area{
+    margin: 28px 0 8px;
+}
+.btn{
+    display: inline-block;
+    padding: 16px 36px;
+    background: var(--pink);
+    color: var(--deep);
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.btn:hover{
+    background: #f2a5bd;
+}
+
+footer{
+    padding: 28px 0 40px;
+    border-top: 1px solid var(--line);
+    color: var(--sub);
+    font-size: 14px;
+}
+
+@media (max-width: 600px){
+    .top h1{
+        font-size: 44px;
+    }
+    .chara{
+        flex-direction: column;
+        align-items: center;
+    }
+}

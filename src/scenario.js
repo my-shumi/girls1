@@ -1,4 +1,4 @@
-//会話の流れ docs/flowchart.md と同じ
+//さくらの会話の流れ design/flowchart-sakura.md と同じ
 //lines: ["だれ", "セリフ", "表情", "フラグ(あるときだけ出す)"]
 //だれ: narr=地の文 me=あなた sakura=さくら
 

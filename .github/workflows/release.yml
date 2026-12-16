@@ -42,4 +42,4 @@ jobs:
           git push origin :refs/tags/latest 2>$null
           $global:LASTEXITCODE = 0
           $notes = "girls1-setup.exe を好きな場所に保存して実行すると、インストール先を選べます。`n`n（$((Get-Date).ToUniversalTime().AddHours(9).ToString('yyyy-MM-dd HH:mm')) 日本時間に作成）"
-          gh release create latest dist/girls1-setup.exe --target $env:GITHUB_SHA --title "さくらちゃん（いちばん新しい版）" --notes $notes --latest
+          gh release create latest dist/girls1-setup.exe --target $env:GITHUB_SHA --title "girls1（開発中・いちばん新しい版）" --notes $notes --latest

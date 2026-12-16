@@ -20,7 +20,7 @@ function get_target()
 function write_bat(dir)
 {
     let bat = "@echo off\r\nstart \"\" \"%~dp0app\\girls1.exe\"\r\n";
-    fs.writeFileSync(path.join(dir, "さくらちゃんに会う.bat"), bat, "ascii");
+    fs.writeFileSync(path.join(dir, "girls1を起動.bat"), bat, "ascii");
 }
 
 async function main()
@@ -44,7 +44,7 @@ async function main()
         overwrite: true,
         asar: true,
         prune: true,
-        ignore: [/^\/node_modules($|\/)/, /^\/dist($|\/)/, /^\/data($|\/)/, /^\/docs($|\/)/, /^\/scripts($|\/)/, /^\/\.git/]
+        ignore: [/^\/node_modules($|\/)/, /^\/dist($|\/)/, /^\/data($|\/)/, /^\/docs($|\/)/, /^\/design($|\/)/, /^\/build($|\/)/, /^\/scripts($|\/)/, /^\/\.git/]
     });
     let built = out[0];
     //console.log(built);
@@ -64,7 +64,7 @@ async function main()
     write_bat(target);
 
     console.log("できた！ " + target);
-    console.log("「さくらちゃんに会う.bat」をダブルクリックで起動します。");
+    console.log("「girls1を起動.bat」をダブルクリックで起動します。");
 }
 
 main().catch((e) => {
