@@ -11,13 +11,17 @@ Duetのクレジットが余っているので女の子を愛でるアプリで�
 
 ## USBメモリに入れる
 
-1. リリースのページを開きます：https://github.com/my-shumi/girls1/releases/latest
-2. 「girls1.zip」をクリックしてダウンロードします
-3. ダウンロードした girls1.zip をダブルクリックで開きます
-4. 中の「girls1」フォルダを、USBメモリにドラッグしてコピーします
-5. USBメモリの girls1 フォルダの「さくらちゃんに会う.bat」をダブルクリックすると起動します
+パソコンの中には何も置かずに、USBメモリの好きなフォルダに入れられます。
 
-zip は、このリポジトリが更新されるたびに自動で作り直されます。新しい版にするときは、USBメモリの girls1 フォルダの中の `app` フォルダを消してから、新しい zip の `app` フォルダをコピーします。`data` フォルダ（設定とセーブ）はそのまま残せます。
+1. USBメモリの中に、入れたい場所のフォルダを作っておきます（例：`D:\あそび`）
+2. リリースのページを開きます：https://github.com/my-shumi/girls1/releases/latest
+3. 「girls1.zip」を右クリックして「名前を付けてリンク先を保存」を選び、1 のフォルダに保存します（ブラウザによっては「名前を付けて保存」）
+4. USBメモリの girls1.zip を右クリックして「すべて展開」を選びます。展開先の欄の最後にある `\girls1` を消して（`D:\あそび` だけにして）「展開」を押します
+5. できた girls1 フォルダの「さくらちゃんに会う.bat」をダブルクリックすると起動します。展開が終わったら girls1.zip は消してかまいません
+
+zip は、このリポジトリが更新されるたびに自動で作り直されます。新しい版にするときは、girls1 フォルダの中の `app` フォルダを、新しい zip の `app` フォルダと入れかえます。`data` フォルダ（設定とセーブ）はそのまま残せます。
+
+アプリが使うキャッシュや設定は、全部 USBメモリの `data` フォルダに入ります。パソコン側には作りません。
 
 USBメモリの中はこうなります。
 
@@ -68,7 +72,7 @@ Gemini のキーは USB メモリの `data\settings.json` にそのまま保存�
 
 ## 作る人むけ
 
-- 自分のパソコンで組み立てて USB に入れる：`npm install` のあと `npm run usb -- E`（`E` は USB のドライブ文字。PowerShell では `npm.cmd install`、`npm.cmd run usb -- E`）
+- 自分のパソコンで組み立てて USB に入れる：`npm install` のあと `npm run usb -- E`（PowerShell では `npm.cmd install`、`npm.cmd run usb -- E`）。`E` だけだと `E:\girls1` にできます。`npm run usb -- "E:\あそび"` のようにフォルダを書くと、その中に girls1 ができます。この方法はパソコンの中にも組み立て用のファイルができます
 - main に push すると、Windows で組み立てた zip がリリースに置かれます（`.github/workflows/release.yml`）
 - `npm start`：その場で起動
 - `npm run check`：会話の流れがつながっているか確かめる

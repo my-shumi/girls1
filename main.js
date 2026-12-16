@@ -140,6 +140,15 @@ async function ask_gemini(s, system, messages)
 }
 
 
+//パソコン側にキャッシュとか作らない 全部 data/electron へ
+//ready より前じゃないとだめ
+let el_dir = path.join(get_data_dir(), "electron");
+app.setPath("userData", el_dir);
+app.setPath("sessionData", el_dir);
+app.setPath("crashDumps", path.join(el_dir, "crash"));
+app.setAppLogsPath(path.join(el_dir, "logs"));
+
+
 ipcMain.handle("settings:get", () => {
     return settings_for_screen();
 });
@@ -202,7 +211,8 @@ function make_window()
         webPreferences: {
             preload: path.join(__dirname, "preload.js"),
             contextIsolation: true,
-            nodeIntegration: false
+            nodeIntegration: false,
+            spellcheck: false
         }
     });
     win.loadFile(path.join(__dirname, "src", "index.html"));
