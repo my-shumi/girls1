@@ -80,3 +80,6 @@ Gemini のキーはインストール先の `data\settings.json` にそのまま
 - さくらの会話の流れ：`src/scenario.js`、図は `design/flowchart-sakura.md`
 - さくらの設定（AIに渡すもの）と決まった返事：`src/sakura.js`
 - 公式サイト：`docs/`（GitHub Pages）
+
+## 開発を引き継ぐとき
+- 作業のきまりは `CLAUDE.md`、いまの状態と次にやることは `design/HANDOFF.md` にあります
